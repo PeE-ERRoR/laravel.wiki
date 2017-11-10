@@ -1,1 +1,1 @@
-Welcome to the laravel wiki!
+[bootsrap 4](https://hackerthemes.com/bootstrap-cheatsheet/#justify-content-end)
